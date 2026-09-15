@@ -14,8 +14,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/adiscope/Adiscope-iOS-Pangle.git",
       "state" : {
-        "revision" : "d7672d6aabe5c195d6f6cd10847e3e1021e4aa74",
-        "version" : "5.4.0"
+        "revision" : "fb7ff51e52b7ea7bb0bd99b8fdc40e09b38e2714",
+        "version" : "5.5.0"
       }
     },
     {
@@ -185,8 +185,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/adiscope/AdiscopeMediaMaxAdapterPangle-SwiftPackageManager.git",
       "state" : {
-        "revision" : "947b0e3b29f32dd5bf10328d74e60df39e378425",
-        "version" : "5.4.0"
+        "revision" : "a5658f5500e322bd77f4413bca518b8eed8f07c1",
+        "version" : "5.5.0"
       }
     },
     {
@@ -221,8 +221,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/adiscope/AdiscopeMediaPangle-SwiftPackageManager.git",
       "state" : {
-        "revision" : "820e0c4a1bee7885af267699b999716303437571",
-        "version" : "5.4.0"
+        "revision" : "ca75ca08cd28cf7fc24483ae6dcd9f45a65328e3",
+        "version" : "5.5.0"
       }
     },
     {
