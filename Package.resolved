@@ -32,8 +32,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/adiscope/AdiscopeMediaAdManager-SwiftPackageManager.git",
       "state" : {
-        "revision" : "26312e62c671fa82846e2f30e3c1a6472b22cf4e",
-        "version" : "5.4.0"
+        "revision" : "36856220930e03f3b0218388f5728af6e35fe87a",
+        "version" : "5.6.0"
       }
     },
     {
@@ -41,8 +41,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/adiscope/AdiscopeMediaAdMob-SwiftPackageManager.git",
       "state" : {
-        "revision" : "11fa8dd14117bec766d88d8de08a4efa1c81b335",
-        "version" : "5.4.0"
+        "revision" : "8a18699b3d3b530196983f81ac87317260fd173f",
+        "version" : "5.6.0"
       }
     },
     {
@@ -68,8 +68,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/adiscope/AdiscopeMediaMaxAdapterAdManager-SwiftPackageManager.git",
       "state" : {
-        "revision" : "121291bf31c7dbb948fad98ca4a9c86808dde14e",
-        "version" : "5.4.0"
+        "revision" : "a3fb5b22586cd683cc71b367649dd785595f8ce1",
+        "version" : "5.6.0"
       }
     },
     {
@@ -77,8 +77,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/adiscope/AdiscopeMediaMaxAdapterAdMob-SwiftPackageManager.git",
       "state" : {
-        "revision" : "3a58f6b019cba2b8511d59d35799d5c97b658083",
-        "version" : "5.4.0"
+        "revision" : "b050d65663112a6dc010974833405a5958ed0eeb",
+        "version" : "5.6.0"
       }
     },
     {
@@ -131,8 +131,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/adiscope/AdiscopeMediaMaxAdapterInMobi-SwiftPackageManager.git",
       "state" : {
-        "revision" : "a613c8edea66548e532727fc76a390aec9afc48f",
-        "version" : "5.4.0"
+        "revision" : "261819659e6c14328bdf67b3a6c1b19782b55332",
+        "version" : "5.6.0"
       }
     },
     {
@@ -230,8 +230,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/adiscope/AdiscopeMediaTnkPub-SwiftPackageManager.git",
       "state" : {
-        "revision" : "02c8849a5b930e8eeb5db433d430c2df4903b6ee",
-        "version" : "5.2.0"
+        "revision" : "9e2cf0c7afdeec1a0c8ea888c28c0bf90532db2b",
+        "version" : "5.6.0"
       }
     },
     {
@@ -275,8 +275,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/googleads/swift-package-manager-google-mobile-ads.git",
       "state" : {
-        "revision" : "8d08e4396ea955a7d2baf067c0eedfc34ca0821d",
-        "version" : "13.2.0"
+        "revision" : "d1fa1f5c1dfe3b43d56c73f4de388ad3316618bc",
+        "version" : "13.11.0"
       }
     },
     {

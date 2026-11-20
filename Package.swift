@@ -13,21 +13,21 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/adiscope/AdiscopeLuckyEvent-SwiftPackageManager.git", exact: "5.4.0"),
-        .package(url: "https://github.com/adiscope/AdiscopeMediaAdManager-SwiftPackageManager.git", exact: "5.4.0"),
-        .package(url: "https://github.com/adiscope/AdiscopeMediaAdMob-SwiftPackageManager.git", exact: "5.4.0"),
+        .package(url: "https://github.com/adiscope/AdiscopeMediaAdManager-SwiftPackageManager.git", exact: "5.6.0"),
+        .package(url: "https://github.com/adiscope/AdiscopeMediaAdMob-SwiftPackageManager.git", exact: "5.6.0"),
         .package(url: "https://github.com/adiscope/AdiscopeMediaChartBoost-SwiftPackageManager.git", exact: "5.4.0"),
         .package(url: "https://github.com/adiscope/AdiscopeMediaPangle-SwiftPackageManager.git", exact: "5.5.0"),
-        .package(url: "https://github.com/adiscope/AdiscopeMediaTnkPub-SwiftPackageManager.git", exact: "5.2.0"),
+        .package(url: "https://github.com/adiscope/AdiscopeMediaTnkPub-SwiftPackageManager.git", exact: "5.6.0"),
         .package(url: "https://github.com/adiscope/AdiscopeMediaVungle-SwiftPackageManager.git", exact: "5.4.0"),
         .package(url: "https://github.com/adiscope/AdiscopeMediaMax-SwiftPackageManager.git", exact: "5.4.0"),
-        .package(url: "https://github.com/adiscope/AdiscopeMediaMaxAdapterAdManager-SwiftPackageManager.git", exact: "5.4.0"),
-        .package(url: "https://github.com/adiscope/AdiscopeMediaMaxAdapterAdMob-SwiftPackageManager.git", exact: "5.4.0"),
+        .package(url: "https://github.com/adiscope/AdiscopeMediaMaxAdapterAdManager-SwiftPackageManager.git", exact: "5.6.0"),
+        .package(url: "https://github.com/adiscope/AdiscopeMediaMaxAdapterAdMob-SwiftPackageManager.git", exact: "5.6.0"),
         .package(url: "https://github.com/adiscope/AdiscopeMediaMaxAdapterBidMachine-SwiftPackageManager.git", exact: "5.4.0"),
         .package(url: "https://github.com/adiscope/AdiscopeMediaMaxAdapterBigo-SwiftPackageManager.git", exact: "5.4.0"),
         .package(url: "https://github.com/adiscope/AdiscopeMediaMaxAdapterChartBoost-SwiftPackageManager.git", exact: "5.4.0"),
         .package(url: "https://github.com/adiscope/AdiscopeMediaMaxAdapterDTExchange-SwiftPackageManager.git", exact: "5.4.0"),
         .package(url: "https://github.com/adiscope/AdiscopeMediaMaxAdapterFan-SwiftPackageManager.git", exact: "5.4.0"),
-        .package(url: "https://github.com/adiscope/AdiscopeMediaMaxAdapterInMobi-SwiftPackageManager.git", exact: "5.4.0"),
+        .package(url: "https://github.com/adiscope/AdiscopeMediaMaxAdapterInMobi-SwiftPackageManager.git", exact: "5.6.0"),
         .package(url: "https://github.com/adiscope/AdiscopeMediaMaxAdapterIronSource-SwiftPackageManager.git", exact: "5.4.0"),
         .package(url: "https://github.com/adiscope/AdiscopeMediaMaxAdapterLine-SwiftPackageManager.git", exact: "5.4.0"),
         .package(url: "https://github.com/adiscope/AdiscopeMediaMaxAdapterMobVista-SwiftPackageManager.git", exact: "5.4.0"),
@@ -73,8 +73,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "Adiscope",
-            url: "https://github.com/adiscope/Adiscope-iOS-Sample/releases/download/5.5.0/Adiscope.zip",
-            checksum: "6d1f0353e249251226b5e60cba290d22b99c257d1f1f6b9597900f6c5d2efecc"
+            url: "https://github.com/adiscope/Adiscope-iOS-Sample/releases/download/5.6.0/Adiscope.zip",
+            checksum: "aecb19f79bd7f5e2180928e741dec2c482ee316218473dd16aadd97a69ab71fe"
         ),
     ]
 )
